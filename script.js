@@ -14,9 +14,9 @@ const todos = {
     { id: 6, task: 'No Online Shopping', time: 'All Day', target: 'Avoid online shopping', points: 5 },
     { id: 7, task: 'No Smoking / Pan Masala', time: 'All Day', target: 'Complete avoidance', points: 10 },
     { id: 8, task: 'Sleep for 8 Hours', time: 'Night', target: 'Minimum 8 hours sleep', points: 10 },
-    { id: 9, task: 'Mobile Screen Time', time: 'All Day', target: 'Less than 2 hours', points: 10 },
+    { id: 9, task: 'Mobile Screen Time', time: 'All Day', target: 'Less than 2 hours', points: 5 },
     { id: 10, task: 'Drink Water', time: 'All Day', target: '3 litres', points: 5 },
-    { id: 11, task: 'Social Media Work', time: 'Anytime', target: 'Create / Share content', points: 10 }
+    { id: 11, task: 'Social Media Work', time: 'Anytime', target: 'Create / Share content', points: 5 }
   ],
 
   weekends: [
@@ -29,6 +29,8 @@ const todos = {
     { id: 7, task: 'Drink Water', time: 'All Day', target: '3 litres', points: 15 }
   ]
 };
+
+// Weekdays Total: 100 Points
 
 /* ===== STATE (the Google Sheet is the source of truth) ===== */
 let days = {}, tab = 'today', picked = null, filter = 'All', loaded = false;
