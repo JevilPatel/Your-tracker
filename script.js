@@ -6,29 +6,32 @@ const TZ = 'Asia/Kolkata';
 // Keep an id for the same task forever; give new tasks a new id.
 const todos = {
   weekdays: [
-    { id: 1, task: 'Wake Up', time: '07:00', target: 'Wake up at 7 AM', points: 10 },
-    { id: 2, task: 'Exercise / Walking', time: '07:30', target: 'Daily exercise or walking', points: 15 },
-    { id: 3, task: 'Learning', time: '09:30', target: 'Minimum 1 hour', points: 15 },
-    { id: 4, task: 'Read Book', time: 'Anytime', target: 'Daily reading', points: 10 },
-    { id: 5, task: 'No Outside Food', time: 'All Day', target: 'Eat only homemade food', points: 10 },
-    { id: 6, task: 'No Online Shopping', time: 'All Day', target: 'Avoid online shopping', points: 5 },
-    { id: 7, task: 'No Smoking / Pan Masala', time: 'All Day', target: 'Complete avoidance', points: 10 },
-    { id: 8, task: 'Sleep for 8 Hours', time: 'Night', target: 'Minimum 8 hours sleep', points: 10 },
-    { id: 9, task: 'Mobile Screen Time', time: 'All Day', target: 'Less than 2 hours', points: 5 },
-    { id: 10, task: 'Drink Water', time: 'All Day', target: '3 litres', points: 5 },
-    { id: 11, task: 'Social Media Work', time: 'Anytime', target: 'Create / Share content', points: 5 }
+    { id: 1,  task: 'Wake Up',                    time: '07:00', points: 10 },
+    { id: 2,  task: 'Exercise / Walking',         time: '07:30', points: 15 },
+    { id: 3,  task: 'Learning (Minimum 1 Hour)',  time: '09:30', points: 15 },
+    { id: 4,  task: 'Read Book',                  time: 'Anytime', points: 10 },
+    { id: 5,  task: 'No Outside Food',            time: 'All Day', points: 10 },
+    { id: 6,  task: 'No Online Shopping',         time: 'All Day', points: 5 },
+    { id: 7,  task: 'No Smoking / Pan Masala',     time: 'All Day', points: 10 },
+    { id: 8,  task: 'Sleep for 8 Hours',          time: 'Night', points: 10 },
+    { id: 9,  task: 'Mobile Screen Time (<2 Hrs)',time: 'All Day', points: 5 },
+    { id: 10, task: 'Drink Water (3 Litres)',      time: 'All Day', points: 5 },
+    { id: 11, task: 'Social Media Work',          time: 'Anytime', points: 5 }
   ],
 
   weekends: [
-    { id: 1, task: 'Wake Up', time: '07:00', target: 'Wake up at 7 AM', points: 10 },
-    { id: 2, task: 'Exercise / Walking', time: '07:30', target: 'Daily exercise or walking', points: 15 },
-    { id: 3, task: 'Learning', time: '09:30', target: 'Minimum 2-3 hours', points: 25 },
-    { id: 4, task: 'Read Book', time: 'Anytime', target: 'Daily reading', points: 10 },
-    { id: 5, task: 'Play Game for Social Media', time: 'Anytime', target: 'Play game and create gaming content', points: 15 },
-    { id: 6, task: 'Sleep for 8 Hours', time: 'Night', target: 'Minimum 8 hours sleep', points: 10 },
-    { id: 7, task: 'Drink Water', time: 'All Day', target: '3 litres', points: 15 }
+    { id: 1, task: 'Wake Up',                      time: '07:00', points: 10 },
+    { id: 2, task: 'Exercise / Walking',           time: '07:30', points: 15 },
+    { id: 3, task: 'Learning (2-3 Hours)',         time: '09:30', points: 25 },
+    { id: 4, task: 'Read Book',                    time: 'Anytime', points: 10 },
+    { id: 5, task: 'Play Game for Social Media',   time: 'Anytime', points: 15 },
+    { id: 6, task: 'Sleep for 8 Hours',            time: 'Night', points: 10 },
+    { id: 7, task: 'Drink Water (3 Litres)',        time: 'All Day', points: 15 }
   ]
 };
+
+// Weekdays: 100 Points
+// Weekends: 100 Points
 
 // Weekdays Total: 100 Points
 
