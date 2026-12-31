@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Daily</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div><h1 id="day">Today</h1><p id="date"></p></div>
+      <div class="side"><b id="clock"></b><span id="sync"></span></div>
+    </header>
+    <div id="error" hidden></div>
+    <div id="view"></div>
+  </main>
+  <nav>
+    <button data-tab="today" class="on"><i class="fa-solid fa-circle-check"></i>Today</button>
+    <button data-tab="history"><i class="fa-solid fa-clock-rotate-left"></i>History</button>
+    <button data-tab="calendar"><i class="fa-solid fa-calendar"></i>Calendar</button>
+    <button data-tab="stats"><i class="fa-solid fa-chart-simple"></i>Stats</button>
+  </nav>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

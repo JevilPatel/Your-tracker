@@ -1,0 +1,50 @@
+:root { --bg:#f2f2f7; --card:#fff; --text:#1c1c1e; --muted:#6e6e73; --line:#e5e5ea;
+  --blue:#007aff; --green:#34c759; --red:#ff3b30; }
+* { box-sizing:border-box; margin:0; -webkit-tap-highlight-color:transparent; }
+[hidden] { display:none !important; }
+body { background:var(--bg); color:var(--text); font:16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, "Segoe UI", sans-serif; }
+main { max-width:480px; margin:auto; padding:calc(20px + env(safe-area-inset-top)) 16px calc(100px + env(safe-area-inset-bottom)); }
+header { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:16px; }
+h1 { font-size:34px; letter-spacing:-.6px; }
+h2 { font-size:20px; margin:24px 4px 10px; }
+header p, small, .side span { color:var(--muted); font-size:13px; }
+.side { text-align:right; } .side b { display:block; font-size:20px; font-variant-numeric:tabular-nums; }
+.card { background:var(--card); border-radius:18px; box-shadow:0 4px 18px rgba(0,0,0,.05); overflow:hidden; }
+.hero { display:flex; gap:20px; align-items:center; padding:20px; }
+.ring { position:relative; width:118px; flex:none; }
+.ring svg { transform:rotate(-90deg); display:block; }
+.ring circle { fill:none; stroke-width:11; stroke:var(--line); }
+.ring .fill { stroke:var(--green); stroke-linecap:round; stroke-dasharray:100; transition:stroke-dashoffset .6s ease; }
+.ring b { position:absolute; inset:0; display:grid; place-items:center; font-size:26px; }
+.score { font-size:30px; font-weight:700; }
+.bar { height:8px; margin-top:12px; background:var(--line); border-radius:9px; overflow:hidden; }
+.bar i { display:block; height:100%; background:var(--green); transition:width .6s ease; }
+.msg { font-weight:600; margin:4px 0; }
+.seg { display:flex; background:var(--line); border-radius:10px; padding:2px; margin:18px 0 10px; }
+.seg button { flex:1; border:0; background:none; padding:6px; border-radius:8px; font:inherit; font-size:14px; color:var(--text); }
+.seg button.on { background:var(--card); box-shadow:0 1px 4px rgba(0,0,0,.12); font-weight:600; }
+.row { display:flex; align-items:center; gap:12px; width:100%; padding:13px 16px; border:0; border-bottom:1px solid var(--line); background:none; font:inherit; color:inherit; text-align:left; }
+.row:last-child { border:0; }
+.row > span { flex:1; } .row small { display:block; }
+.check { width:28px; height:28px; border-radius:50%; border:2px solid #c7c7cc; background:none; color:transparent; flex:none; transition:.25s; cursor:pointer; }
+.done .check { background:var(--green); border-color:var(--green); color:#fff; transform:scale(1.05); }
+.done .name { color:var(--muted); text-decoration:line-through; }
+.check:disabled { cursor:default; } .saving .check { opacity:.4; }
+.tag { font-size:12px; font-weight:600; color:var(--muted); }
+.done .tag { color:var(--green); } .missed .tag { color:var(--red); }
+.cal { display:grid; grid-template-columns:repeat(7,1fr); gap:5px; padding:12px; text-align:center; }
+.cal button { aspect-ratio:1; border:0; border-radius:50%; background:none; font:inherit; color:inherit; }
+.cal button.has { background:rgba(52,199,89,var(--a)); }
+.cal button.sel { outline:2px solid var(--blue); }
+.monthbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+.monthbar button, .back { border:0; background:none; color:var(--blue); font:inherit; padding:8px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.grid .card { padding:16px; } .grid b { display:block; font-size:28px; }
+.empty { padding:24px; text-align:center; color:var(--muted); }
+#error { background:#ffe5e3; color:#a3140c; padding:12px; border-radius:12px; margin-bottom:12px; }
+nav { position:fixed; bottom:0; left:0; right:0; display:flex; background:rgba(255,255,255,.88); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-top:1px solid var(--line); padding:8px 0 calc(8px + env(safe-area-inset-bottom)); }
+nav button { flex:1; border:0; background:none; color:var(--muted); font-size:11px; }
+nav i { display:block; font-size:20px; margin-bottom:3px; }
+nav button.on { color:var(--blue); }
+button:focus-visible { outline:2px solid var(--blue); }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
