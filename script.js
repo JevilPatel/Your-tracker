@@ -1,5 +1,5 @@
 /* ===== CONFIG ===== */
-const API_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';   // ends in /exec
+const API_URL = 'https://script.google.com/macros/s/AKfycbwYXqk3_92uBFAZ5GIdUptTMRrC2LmhPZTKdCvGV6TRDq1sneUlo5_MTBljl8vzqkGn/exec';   // ends in /exec
 const TZ = 'Asia/Kolkata';
 
 // Edit tasks here. Each list must total exactly 100. Array order = screen order.
